@@ -85,19 +85,19 @@ Las **estrategias de salida** son tan importantes como las de entrada. No te ena
 
 ## FAQs sobre Gestión de Riesgo Avanzada en Trading
 
-### ### ¿Qué es la gestión de riesgo avanzada en trading?
+### ¿Qué es la gestión de riesgo avanzada en trading?
 La **gestión de riesgo avanzada en trading** va más allá de solo establecer un *stop loss*. Implica una comprensión profunda de cómo el tamaño de posición, la diversificación, la correlación de activos, el riesgo de ruina y la psicología impactan tu capital total. Su objetivo es asegurar la supervivencia del capital y la consistencia a largo plazo, adaptándose a diferentes condiciones de mercado y perfiles de riesgo.
 
-### ### ¿Cómo calcular el tamaño de posición de forma avanzada?
+### ¿Cómo calcular el tamaño de posición de forma avanzada?
 Para calcular el tamaño de posición de forma avanzada, primero define un porcentaje de riesgo fijo por operación (ej. 1-2% de tu capital). Luego, divide el monto monetario de ese riesgo por la distancia de tu *stop loss* en pips (o la volatilidad esperada del activo) y multiplica por el valor del pip (o unidad del activo). Esto asegura que, sin importar dónde coloques tu *stop loss*, tu pérdida monetaria sea siempre la misma. Considera también la volatilidad del activo y la liquidez del mercado.
 
-### ### ¿Qué es el riesgo de ruina y cómo se evita en trading?
+### ¿Qué es el riesgo de ruina y cómo se evita en trading?
 El **riesgo de ruina** es la probabilidad de que tu capital de trading se reduzca a un nivel inoperable o se agote por completo debido a una serie de pérdidas. Se evita reduciendo el porcentaje de riesgo por operación, teniendo una estrategia con una relación riesgo/beneficio positiva y una tasa de acierto razonable, y estableciendo reglas de suspensión (parar de operar después de N pérdidas consecutivas o X% de pérdida diaria/semanal).
 
-### ### ¿Por qué es importante la diversificación en la gestión de riesgo avanzada?
+### ¿Por qué es importante la diversificación en la gestión de riesgo avanzada?
 La diversificación en la **gestión de riesgo avanzada** es crucial para no concentrar todo tu riesgo en un solo activo o tipo de operación. Implica distribuir tus operaciones en diferentes mercados (Forex, acciones, criptos), activos no correlacionados o incluso estrategias distintas. Esto reduce el impacto negativo si un solo activo o estrategia tiene un mal desempeño, protegiendo tu capital global.
 
-### ### ¿Cómo influye la psicología en la gestión de riesgo avanzada?
+### ¿Cómo influye la psicología en la gestión de riesgo avanzada?
 La psicología es fundamental porque las emociones como el miedo, la avaricia, la euforia o la frustración pueden llevarte a romper tus reglas de gestión de riesgo. Una **gestión de riesgo avanzada** requiere disciplina para seguir el plan, honestidad para conocer tu tolerancia al riesgo y la capacidad de aceptar pérdidas como parte del negocio. Un diario de trading y pausas estratégicas son herramientas clave para mantener la mente fría.
 
 ## La Gestión de Riesgo: Tu Escudo en la Batalla del Trading

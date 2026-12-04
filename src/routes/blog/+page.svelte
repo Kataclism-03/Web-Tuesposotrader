@@ -6,6 +6,7 @@
             title?: string;
             description?: string;
             date?: string;
+            updated?: string;
             author?: string;
         };
     }
@@ -19,7 +20,7 @@
             slug,
             title: metadata.title || 'Artículo sin título',
             description: (metadata.description || '').replace(/\*\*/g, ''),
-            date: metadata.date || 'Reciente',
+            date: metadata.updated || metadata.date || 'Reciente',
             author: metadata.author || 'Tu Esposo Trader'
         };
     }).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());

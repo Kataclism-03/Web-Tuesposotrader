@@ -2,22 +2,39 @@
   import { page } from '$app/stores';
   import { TELEGRAM_LINKS, INTERACTIVE_TOOLS, trackTelegramClick } from '$lib/config.js';
 
+  /**
+   * @typedef {{ q: string; a: string }} FaqEntry
+   */
+
+  /**
+   * @type {{
+   *   title?: string;
+   *   description?: string;
+   *   date?: string;
+   *   updated?: string;
+   *   author?: string;
+   *   faqs?: FaqEntry[];
+   *   children?: import('svelte').Snippet;
+   * }}
+   */
   let {
     title = "Blog | Tu Esposo Trader",
-    description = "Guías prácticas sobre opciones binarias, forex, gestión de riesgo y copytrading en Latinoamérica.",
+    description = "Guías prácticas sobre opciones binarias, forex, gestión de riesgo y psicotrading en Latinoamérica.",
     date = "",
+    updated = "",
     author = "Tu Esposo Trader",
+    faqs = [],
     children
   } = $props();
 
   let canonicalUrl = $derived(`https://tuesposotrader.com${$page.url.pathname}`);
 
-  // Evita que Google corte títulos mayores a ~60 caracteres en resultados de búsqueda
+  // Entrega el título íntegro a Google sin mutilar palabras ni borrar el año o país
   let seoTitle = $derived(
-    title.length <= 41
-      ? `${title} | Tu Esposo Trader`
-      : title.length > 62
-        ? `${title.slice(0, 59).trimEnd()}…`
+    title.includes('Tu Esposo Trader')
+      ? title
+      : title.length <= 44
+        ? `${title} | Tu Esposo Trader`
         : title
   );
 
@@ -25,16 +42,22 @@
     description.replace(/\*\*/g, '').replace(/\*/g, '').trim().slice(0, 158)
   );
 
-  let formattedDate = $derived.by(() => {
-    if (!date) return '';
-    const parsed = new Date(`${date}T12:00:00Z`);
-    if (Number.isNaN(parsed.getTime())) return date;
-    return parsed.toLocaleDateString('es-VE', { year: 'numeric', month: 'long', day: 'numeric' });
-  });
+  let effectiveModified = $derived(updated || date);
 
-  let schemaData = $derived(JSON.stringify({
-    "@context": "https://schema.org",
-    "@graph": [
+  /** @param {string} iso */
+  function formatIsoDate(iso) {
+    if (!iso) return '';
+    const parsed = new Date(`${iso}T12:00:00Z`);
+    if (Number.isNaN(parsed.getTime())) return iso;
+    return parsed.toLocaleDateString('es-VE', { year: 'numeric', month: 'long', day: 'numeric' });
+  }
+
+  let formattedDate = $derived(formatIsoDate(date));
+  let formattedUpdated = $derived(formatIsoDate(updated));
+
+  let schemaData = $derived.by(() => {
+    /** @type {Record<string, unknown>[]} */
+    const graph = [
       {
         "@type": "Article",
         "headline": title,
@@ -55,7 +78,7 @@
         "image": "https://tuesposotrader.com/assets/photos/og-image.png",
         "url": canonicalUrl,
         "datePublished": date,
-        "dateModified": date,
+        "dateModified": effectiveModified,
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": canonicalUrl
@@ -70,8 +93,29 @@
           { "@type": "ListItem", "position": 3, "name": title }
         ]
       }
-    ]
-  }));
+    ];
+
+    if (Array.isArray(faqs) && faqs.length > 0) {
+      graph.push({
+        "@type": "FAQPage",
+        "mainEntity": faqs
+          .filter((item) => item && item.q && item.a)
+          .map((item) => ({
+            "@type": "Question",
+            "name": item.q,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": item.a
+            }
+          }))
+      });
+    }
+
+    return JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": graph
+    });
+  });
 </script>
 
 <svelte:head>
@@ -88,7 +132,9 @@
   <meta property="og:image" content="https://tuesposotrader.com/assets/photos/og-image.png" />
   {#if date}
     <meta property="article:published_time" content={date} />
-    <meta property="article:modified_time" content={date} />
+  {/if}
+  {#if effectiveModified}
+    <meta property="article:modified_time" content={effectiveModified} />
   {/if}
   <meta property="article:author" content={author} />
   <meta name="author" content={author} />
@@ -105,7 +151,9 @@
 <!-- Barra superior rápida de conversión y herramientas antes del texto largo -->
 <aside class="article-top-banner" aria-label="Acceso rápido a comunidad y herramientas">
   <div class="article-top-banner__meta">
-    {#if formattedDate}
+    {#if formattedUpdated}
+      <span class="article-meta-pill">Actualizado: {formattedUpdated}</span>
+    {:else if formattedDate}
       <span class="article-meta-pill">{formattedDate}</span>
     {/if}
     <span class="article-meta-author">Por {author}</span>

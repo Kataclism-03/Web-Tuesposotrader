@@ -149,23 +149,23 @@ La práctica constante en una [cuenta demo para trading](https://tuesposotrader.
 
 ## Preguntas Frecuentes sobre Velas Japonesas (FAQ)
 
-### ### ¿Qué significa el color de una vela japonesa?
+### ¿Qué significa el color de una vela japonesa?
 
 El color de una vela japonesa indica la dirección del movimiento del precio durante el período que representa. Una vela verde (o blanca) significa que el precio de cierre fue más alto que el precio de apertura (movimiento alcista). Una vela roja (o negra) significa que el precio de cierre fue más bajo que el precio de apertura (movimiento bajista).
 
-### ### ¿Cuál es la diferencia entre el cuerpo y las sombras de una vela japonesa?
+### ¿Cuál es la diferencia entre el cuerpo y las sombras de una vela japonesa?
 
 El cuerpo de la vela representa el rango entre el precio de apertura y el precio de cierre. Las sombras (o mechas) son las líneas finas que se extienden por encima y por debajo del cuerpo, indicando los precios máximos y mínimos alcanzados durante el período de la vela.
 
-### ### ¿Son confiables los patrones de velas japonesas para predecir el mercado?
+### ¿Son confiables los patrones de velas japonesas para predecir el mercado?
 
 Los patrones de velas japonesas son herramientas muy útiles para identificar posibles cambios en la dirección del precio o continuaciones de tendencia. Sin embargo, no son 100% infalibles. Su fiabilidad aumenta significativamente cuando se utilizan en conjunto con otras herramientas de análisis técnico, como niveles de soporte y resistencia, indicadores y el contexto general del mercado.
 
-### ### ¿Qué patrón de vela japonesa indica indecisión en el mercado?
+### ¿Qué patrón de vela japonesa indica indecisión en el mercado?
 
 El patrón de vela que mejor indica indecisión en el mercado es el **Doji**. Se caracteriza por tener un cuerpo muy pequeño o casi inexistente, lo que significa que el precio de apertura y cierre fueron muy similares. Esto sugiere que ni compradores ni vendedores lograron tomar el control decisivo durante ese período. Otros patrones con cuerpos pequeños, como el Spinning Top, también indican indecisión.
 
-### ### ¿Cuál es la mejor temporalidad para operar con velas japonesas?
+### ¿Cuál es la mejor temporalidad para operar con velas japonesas?
 
 No hay una "mejor" temporalidad universal; depende de tu estilo de trading. Para scalping o **opciones binarias** a corto plazo, se usan temporalidades de 1 a 5 minutos. Para trading intradía, 15 a 60 minutos. Para swing trading o inversiones a largo plazo, se prefieren gráficos de 4 horas, diarios o semanales. Los patrones suelen ser más fiables en temporalidades más altas debido a la reducción del "ruido" del mercado.
 

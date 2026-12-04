@@ -114,10 +114,10 @@ Investiga a fondo antes de elegir un broker. Busca brokers con buena reputación
 
 ## Preguntas Frecuentes (FAQ) sobre Errores de Trading
 
-### ### ¿Cuál es el error más común de un trader principiante?
+### ¿Cuál es el error más común de un trader principiante?
 El **error más común de un trader principiante** es operar sin un plan de trading definido y sin una adecuada gestión del riesgo. Muchos se lanzan al mercado impulsivamente, arriesgando demasiado capital por operación y sin una estrategia clara, lo que lleva rápidamente a la pérdida de su capital.
 
-### ### ¿Cómo puedo evitar los errores emocionales en el trading?
+### ¿Cómo puedo evitar los errores emocionales en el trading?
 Para evitar los errores emocionales, es crucial desarrollar la disciplina y la inteligencia emocional. Esto implica:
 1.  **Tener un plan de trading y apegarse a él.**
 2.  **Practicar la gestión de riesgo rigurosa** para no sentir la presión de "tener que ganar".
@@ -125,13 +125,13 @@ Para evitar los errores emocionales, es crucial desarrollar la disciplina y la i
 4.  **Llevar un diario de trading** donde anotes tus emociones junto con tus operaciones.
 5.  **Entrenar tu mente** a través de la meditación o ejercicios de enfoque, como se enseña en el psicotrading.
 
-### ### ¿Es recomendable empezar a operar con dinero real inmediatamente?
+### ¿Es recomendable empezar a operar con dinero real inmediatamente?
 No, no es recomendable. Uno de los **errores comunes de traders principiantes** es saltar directamente al dinero real. Es fundamental empezar practicando en una cuenta demo. Esto te permite familiarizarte con la plataforma, probar tu estrategia y cometer errores sin riesgo financiero. Solo cuando demuestres consistencia y rentabilidad en la cuenta demo durante un tiempo prolongado, deberías considerar operar con dinero real, y siempre empezando con una cantidad pequeña.
 
-### ### ¿Qué cantidad de capital debo arriesgar por operación?
+### ¿Qué cantidad de capital debo arriesgar por operación?
 Para un trader principiante, se recomienda arriesgar un porcentaje muy bajo de tu capital total por operación, idealmente entre el **1% y el 2%**. Esto significa que si tienes $100 en tu cuenta, no deberías arriesgar más de $1 o $2 en una sola operación. Esta gestión de riesgo conservadora te protege de grandes pérdidas durante las rachas negativas y te da margen para aprender y mejorar.
 
-### ### ¿Cómo sé si un broker es confiable para operar en Latinoamérica?
+### ¿Cómo sé si un broker es confiable para operar en Latinoamérica?
 Para saber si un broker es confiable, busca las siguientes características:
 1.  **Regulación:** Debe estar regulado por entidades financieras reconocidas (CySEC, FCA, ASIC, etc.).
 2.  **Reputación:** Investiga opiniones de otros traders y foros especializados.

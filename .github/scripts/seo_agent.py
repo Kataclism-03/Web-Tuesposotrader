@@ -124,6 +124,9 @@ def clean_markdown(content):
     content = re.sub(r'^```(?:markdown|md)?\s*\n', '', content)
     # Remover ``` del final
     content = re.sub(r'\n```\s*$', '', content)
+    # Normalizar encabezados con doble numeral (ej. "#### ### Pregunta" -> "### Pregunta")
+    content = re.sub(r'(?m)^####\s+#{1,6}\s+', '### ', content)
+    content = re.sub(r'(?m)^(#{1,3})\s+#{1,6}\s+', r'\1 ', content)
     return content.strip()
 
 

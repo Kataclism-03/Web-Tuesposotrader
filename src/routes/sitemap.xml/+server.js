@@ -18,15 +18,16 @@ const staticPages = [
 const hreflangCodes = ['es-VE', 'es-CO', 'es-MX', 'es-AR', 'es-419', 'es'];
 
 export async function GET() {
-  /** @type {Record<string, { metadata?: { date?: string } }>} */
+  /** @type {Record<string, { metadata?: { date?: string; updated?: string } }>} */
   const blogModules = import.meta.glob('/src/routes/blog/*/+page.md', { eager: true });
 
   const blogPosts = Object.entries(blogModules).map(([path, module]) => {
     const slug = path.split('/').at(-2);
     const metadata = module.metadata || {};
+    const rawDate = metadata.updated || metadata.date;
     return {
       url: `/blog/${slug}`,
-      lastmod: metadata.date ? new Date(metadata.date).toISOString().split('T')[0] : new Date().toISOString().split('T')[0],
+      lastmod: rawDate ? new Date(rawDate).toISOString().split('T')[0] : new Date().toISOString().split('T')[0],
       changefreq: 'weekly',
       priority: '0.8',
     };
