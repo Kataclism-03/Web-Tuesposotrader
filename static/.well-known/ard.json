@@ -1,0 +1,77 @@
+{
+  "specVersion": "0.91",
+  "host": {
+    "displayName": "Tu Esposo Trader",
+    "identifier": "tuesposotrader.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:tuesposotrader.com:content:llms",
+      "displayName": "Tu Esposo Trader — Resumen Editorial y Herramientas (llms.txt)",
+      "description": "Mapa estructurado en Markdown con guías de gestión de riesgo, prevención de estafas y calculadoras financieras gratuitas para Latinoamérica.",
+      "type": "text/markdown",
+      "url": "https://tuesposotrader.com/llms.txt",
+      "representativeQueries": [
+        "Guías educativas de trading y gestión de riesgo en español",
+        "Cómo identificar estafas en plataformas de trading online en Latinoamérica",
+        "Herramientas gratuitas para calcular retiros a Binance y horarios de mercado"
+      ],
+      "trustManifest": {
+        "identity": "did:web:tuesposotrader.com",
+        "canonical": "https://tuesposotrader.com/llms.txt",
+        "updatedAt": "2026-12-04T00:00:00Z"
+      }
+    },
+    {
+      "identifier": "urn:air:tuesposotrader.com:tools:calculadora-retiro-binance",
+      "displayName": "Calculadora de Retiro a Binance (TRC-20, ERC-20 y P2P)",
+      "description": "Herramienta web interactiva para estimar comisiones de red USDT y monto neto recibido en moneda local mediante P2P.",
+      "type": "text/html",
+      "url": "https://tuesposotrader.com/calculadora-retiro-exnova-binance",
+      "representativeQueries": [
+        "Calcular comisión de retiro USDT TRC-20 frente a ERC-20 hacia Binance",
+        "Cuánto dinero neto llega al retirar de Exnova a Binance P2P",
+        "Simulador de costos de retiro cripto para Latinoamérica"
+      ],
+      "trustManifest": {
+        "identity": "did:web:tuesposotrader.com",
+        "canonical": "https://tuesposotrader.com/calculadora-retiro-exnova-binance",
+        "updatedAt": "2026-12-04T00:00:00Z"
+      }
+    },
+    {
+      "identifier": "urn:air:tuesposotrader.com:tools:calculadora-interes-compuesto",
+      "displayName": "Calculadora de Interés Compuesto y Control de Riesgo",
+      "description": "Simulador interactivo de progresión de capital por sesiones con porcentaje fijo o escalonado sin martingala.",
+      "type": "text/html",
+      "url": "https://tuesposotrader.com/calculadora-interes-compuesto",
+      "representativeQueries": [
+        "Calcular plan de trading con porcentaje de riesgo controlado por operación",
+        "Simular interés compuesto por sesiones sin usar martingala",
+        "Tabla de gestión monetaria para cuentas pequeñas de trading"
+      ],
+      "trustManifest": {
+        "identity": "did:web:tuesposotrader.com",
+        "canonical": "https://tuesposotrader.com/calculadora-interes-compuesto",
+        "updatedAt": "2026-12-04T00:00:00Z"
+      }
+    },
+    {
+      "identifier": "urn:air:tuesposotrader.com:tools:horarios-mercado-vivo",
+      "displayName": "Reloj en Vivo de Sesiones Bursátiles (Londres, Nueva York y OTC)",
+      "description": "Panel en tiempo real que muestra la apertura, solapamiento y cierre de sesiones internacionales ajustadas al país del usuario.",
+      "type": "text/html",
+      "url": "https://tuesposotrader.com/horarios-mercado-forex-otc",
+      "representativeQueries": [
+        "A qué hora abre la sesión de Londres y Nueva York en mi país",
+        "Consultar solapamiento de mercado Forex en hora de Venezuela, Colombia o México",
+        "Reloj en tiempo real de sesiones de trading para Latinoamérica"
+      ],
+      "trustManifest": {
+        "identity": "did:web:tuesposotrader.com",
+        "canonical": "https://tuesposotrader.com/horarios-mercado-forex-otc",
+        "updatedAt": "2026-12-04T00:00:00Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Tu Esposo Trader
+
+> Portal educativo independiente en español dedicado a la formación en gestión de riesgo, control emocional (psicotrading), verificación de plataformas y herramientas financieras gratuitas para operadores minoristas en Latinoamérica.
+
+Tu Esposo Trader ofrece guías técnicas paso a paso y calculadoras web sin registro orientadas a proteger el capital del operador hispano, evitar esquemas fraudulentos y planificar sesiones bajo criterios matemáticos verificables.
+
+## Herramientas Interactivas Gratuitas
+
+- [Calculadora de Retiro a Binance (TRC-20 vs ERC-20 y P2P)](https://tuesposotrader.com/calculadora-retiro-exnova-binance): Estima comisiones de red y conversión neta a moneda local por comercio P2P.
+- [Calculadora de Interés Compuesto y Gestión de Riesgo](https://tuesposotrader.com/calculadora-interes-compuesto): Proyecta sesiones paso a paso con fracción porcentual controlada y límites diarios sin martingala.
+- [Reloj de Horarios de Mercado en Vivo (Londres, Nueva York y OTC)](https://tuesposotrader.com/horarios-mercado-forex-otc): Consulta en tiempo real las sesiones bursátiles abiertas según el huso horario de tu país.
+
+## Guías Educativas Principales
+
+- [Índice Completo del Blog Educativo](https://tuesposotrader.com/blog): Biblioteca de artículos sobre análisis técnico, gestión monetaria, fiscalidad y seguridad operativa.
+- [Cómo Empezar en Trading desde Cero: Guía para Principiantes Latinos](https://tuesposotrader.com/blog/como-empezar-en-trading-desde-cero-guia-completa-para-principiantes-latinos): Fundamentos esenciales, cuentas de práctica y plan de riesgo inicial.
+- [Estrategias para Opciones Binarias 2026: 7 Métodos Reales](https://tuesposotrader.com/blog/mejores-estrategias-de-trading-para-opciones-binarias-2026): Estructuras de precio, confluencias y control de exposición por operación.
+- [Estafas en el Trading Online (2026): Cómo Identificarlas](https://tuesposotrader.com/blog/como-identificar-y-evitar-estafas-en-el-trading-online-guia-para-hispanos): Señales de alerta, verificación regulatoria y prevención de fraudes en redes sociales.
+- [Exnova Opiniones 2026: ¿Es Confiable en Latinoamérica?](https://tuesposotrader.com/blog/exnova-opiniones-2026-es-confiable-para-trading-en-latinoamerica): Análisis objetivo de condiciones operativas, métodos de retiro y precauciones de riesgo.
+- [Quotex en Venezuela (2026): Legalidad, Acceso y Retiros](https://tuesposotrader.com/blog/quotex-en-venezuela-es-legal-y-confiable-guia-2026): Guía práctica sobre métodos USDT/Binance y consideraciones locales.
+- [Psicotrading para Principiantes: Domina tu Mente y el Mercado](https://tuesposotrader.com/blog/psicotrading-para-principiantes-domina-tu-mente-y-el-mercado): Protocolos contra sobreoperación y sesgos cognitivos durante rachas adversas.
+
+## Índices y Descubrimiento
+
+- [Página Principal](https://tuesposotrader.com/): Presentación general, acceso a herramientas gratuitas y comunidad educativa.
+- [Mapa del Sitio XML](https://tuesposotrader.com/sitemap.xml): Listado completo de URLs canónicas y fechas de actualización.
+- [Manifiesto de Descubrimiento Agéntico (ARD)](https://tuesposotrader.com/.well-known/ard.json): Catálogo legible por máquina de recursos y calculadoras públicas del dominio.
