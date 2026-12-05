@@ -4,6 +4,11 @@
 
 Tu Esposo Trader ofrece guías técnicas paso a paso y calculadoras web sin registro orientadas a proteger el capital del operador hispano, evitar esquemas fraudulentos y planificar sesiones bajo criterios matemáticos verificables.
 
+## Software y Evidencia
+
+- [EsposoBot — Bot No Custodial en Telegram](https://tuesposotrader.com/#esposobot): MiniApp independiente del Copytrading que ejecuta automatización técnica en la nube sobre tu propia cuenta de Exnova con 0% custodia de capital y selector Práctica (Demo)/Real.
+- [Resultados Reales y Comunidad Verificada](https://tuesposotrader.com/#resultados): Galería de capturas de la interfaz EsposoBot (modo Real y Práctica) y mensajes reales de la comunidad (identidades protegidas) con aviso expreso de riesgo.
+
 ## Herramientas Interactivas Gratuitas
 
 - [Calculadora de Retiro a Binance (TRC-20 vs ERC-20 y P2P)](https://tuesposotrader.com/calculadora-retiro-exnova-binance): Estima comisiones de red y conversión neta a moneda local por comercio P2P.

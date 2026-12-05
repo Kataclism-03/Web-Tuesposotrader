@@ -1,6 +1,8 @@
 <script>
     import { onMount } from 'svelte';
     import { INTERACTIVE_TOOLS, trackTelegramClick } from '$lib/config.js';
+    import EsposoBotShowcase from '../components/EsposoBotShowcase.svelte';
+    import ResultsGallery from '../components/ResultsGallery.svelte';
 
     // ── FOMO Counter (dynamic, persisted per visitor) ──
     let claimedSpots = $state(87);
@@ -231,6 +233,7 @@
           { "@type": "Question", "name": "¿Es gratis unirse a la academia de Tu Esposo Trader?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Los primeros 100 cupos tienen acceso 100% gratuito a todos los beneficios VIP: cursos de trading, señales forex en vivo, copytrading automático, scripts exclusivos y clases en directo." } },
           { "@type": "Question", "name": "¿Qué es el copytrading automático?", "acceptedAnswer": { "@type": "Answer", "text": "El copytrading automático es un sistema donde nuestra IA copia las operaciones de trading institucional directamente a tu cuenta, sin que tengas que hacer nada. El bot de Telegram gestiona todo 24/7." } },
           { "@type": "Question", "name": "¿Puedo ganar dinero desde casa con el copytrading?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. El copytrading es ideal para generar ingresos pasivos desde casa. El sistema funciona automáticamente 24/7 mientras tú te dedicas a tus actividades diarias." } },
+          { "@type": "Question", "name": "¿Qué es EsposoBot y cómo funciona?", "acceptedAnswer": { "@type": "Answer", "text": "EsposoBot es una herramienta independiente del Copytrading, en formato MiniApp de Telegram, que ejecuta automatización técnica directamente sobre tu propia cuenta de Exnova con 0% custodia de capital. Incluye modo Práctica (Demo) y Real." } },
           { "@type": "Question", "name": "¿Necesito experiencia previa para aprender trading?", "acceptedAnswer": { "@type": "Answer", "text": "No. Nuestros cursos van desde cero hasta nivel avanzado. Enmanuel Díaz explica cada concepto de forma simple con 8 años de experiencia en los mercados." } },
           { "@type": "Question", "name": "¿Qué es el psicotrading?", "acceptedAnswer": { "@type": "Answer", "text": "El psicotrading es la disciplina que estudia cómo las emociones afectan las decisiones de trading. Aprender a controlar el miedo, la codicia y el FOMO es clave para ser un trader rentable. Nuestro curso de psicotrading te da herramientas reales para dominar tu mentalidad en el mercado." } },
           { "@type": "Question", "name": "¿Cuándo sale el curso de psicotrading?", "acceptedAnswer": { "@type": "Answer", "text": "El curso de psicotrading de Tu Esposo Trader está próximamente disponible. Únete a nuestra comunidad VIP en Telegram para obtener acceso anticipado exclusivo y ser el primero en saber cuando se lance." } }
@@ -252,6 +255,8 @@
         </div>
     </div>
     <nav id="main-nav" class="header__nav" aria-label="Navegación principal">
+        <a href="#esposobot">EsposoBot</a>
+        <a href="#resultados">Resultados</a>
         <a href="/calculadora-retiro-exnova-binance">Calculadora P2P</a>
         <a href="/calculadora-interes-compuesto">Interés Compuesto</a>
         <a href="/horarios-mercado-forex-otc">Horarios en Vivo</a>
@@ -312,9 +317,17 @@
 <div class="brokers-bar">
     <span>Cursos Premium</span>
     <span>Copytrading IA</span>
+    <span>EsposoBot</span>
     <span>Scripts Personalizados</span>
     <span>Clases en Vivo</span>
 </div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- ESPOSOBOT OFFICIAL SHOWCASE + REAL RESULTS      -->
+<!-- ═══════════════════════════════════════════════ -->
+<EsposoBotShowcase placement="home_esposobot" />
+
+<ResultsGallery />
 
 <!-- ═══════════════════════════════════════════════ -->
 <!-- PSICOTRADING COURSE SECTION                    -->

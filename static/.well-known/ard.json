@@ -19,7 +19,24 @@
       "trustManifest": {
         "identity": "did:web:tuesposotrader.com",
         "canonical": "https://tuesposotrader.com/llms.txt",
-        "updatedAt": "2026-12-04T00:00:00Z"
+        "updatedAt": "2026-12-05T00:00:00Z"
+      }
+    },
+    {
+      "identifier": "urn:air:tuesposotrader.com:product:esposobot",
+      "displayName": "EsposoBot — Bot No Custodial en Telegram y Resultados Reales",
+      "description": "MiniApp independiente del Copytrading con arquitectura 0% custodia de fondos, modo Práctica/Real y galería de capturas reales sobre Exnova.",
+      "type": "text/html",
+      "url": "https://tuesposotrader.com/#esposobot",
+      "representativeQueries": [
+        "Cómo funciona EsposoBot de Tu Esposo Trader en Telegram",
+        "Bot de trading no custodial para Exnova con modo práctica y real",
+        "Resultados reales de EsposoBot y comunidad"
+      ],
+      "trustManifest": {
+        "identity": "did:web:tuesposotrader.com",
+        "canonical": "https://tuesposotrader.com/#esposobot",
+        "updatedAt": "2026-12-05T00:00:00Z"
       }
     },
     {
