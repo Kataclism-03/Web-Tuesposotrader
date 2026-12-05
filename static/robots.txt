@@ -6,4 +6,3 @@ Disallow: /_app/
 Disallow: /build/
 
 Sitemap: https://tuesposotrader.com/sitemap.xml
-Agentmap: https://tuesposotrader.com/.well-known/ard.json
