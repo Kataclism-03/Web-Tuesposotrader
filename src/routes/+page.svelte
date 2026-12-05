@@ -595,7 +595,7 @@
 </footer>
 
 <!-- Mobile Sticky CTA Bar (solo visible en móvil) -->
-<div id="mobile-sticky-cta" class="mobile-sticky-cta" aria-hidden="true">
+<div id="mobile-sticky-cta" class="mobile-sticky-cta" role="region" aria-label="Acceso directo a la comunidad de Telegram">
     <a class="btn btn-primary mobile-sticky-cta__btn" href="https://t.me/+gsWkXwzphmUzZmYx" target="_blank" rel="noopener" data-sveltekit-reload>
         🚀 Quiero Copiar Tus Señales — Gratis
     </a>
